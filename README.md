@@ -26,7 +26,7 @@ Applied AI · Web · Infrastructure · Security
 
 | Year | Competition | Result |
 |---|---|---|
-| 2026 | Break the Code (Sopra Steria) | **1st** |
+| 2026 | Break the Code (Sopra Steria) | **1st**, in a team of three |
 | 2025 | Passe ton hack d'abord (~7,000 participants) | **4th** nationally, solo against teams of up to six |
 | 2024 | Passe ton hack d'abord (~5,000 participants, 1,180 teams) | **6th** nationally, 2nd in category |
 
